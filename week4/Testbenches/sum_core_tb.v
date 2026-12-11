@@ -33,7 +33,7 @@ module sum_core_tb;
         if (dut.RF.registers[7] === 32'd55)
             $display("SUM PROGRAM: PASS");
         else
-            $display("SUM PROGRAM: FAIL");
+            $fatal(1, "SUM PROGRAM: FAIL");
 
         $finish;
     end

@@ -36,7 +36,7 @@ module fibonacci_core_tb;
             (dut.RF.registers[6] === 32'd89))
             $display("FIBONACCI PROGRAM: PASS");
         else
-            $display("FIBONACCI PROGRAM: FAIL");
+            $fatal(1, "FIBONACCI PROGRAM: FAIL");
 
         $finish;
     end

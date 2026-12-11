@@ -1,6 +1,6 @@
 `timescale 1ns/1ps
 
-module riscv_core_tb;
+module jump_test_tb;
 
     reg clk = 0;
     reg reset;
@@ -17,7 +17,7 @@ module riscv_core_tb;
 
     initial begin
         $dumpfile("dump.vcd");
-        $dumpvars(0, riscv_core_tb);
+        $dumpvars(0, jump_test_tb);
 
         reset = 1;
         #20;

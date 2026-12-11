@@ -48,7 +48,7 @@ module array_copy_core_tb;
         if (errors == 0)
             $display("ARRAY COPY PROGRAM: PASS");
         else
-            $display("ARRAY COPY PROGRAM: FAIL");
+            $fatal(1, "ARRAY COPY PROGRAM: FAIL");
 
         $finish;
     end
